@@ -1,0 +1,20 @@
+Freedom Fighters VR 0.3.2 development prototype
+
+1. Open FFVRSettings.exe and select the supported GOG Freedom.exe.
+2. Select a connection: Meta Quest Link / Air Link, VDXR, or SteamVR.
+3. Start the game from the settings window. The menu uses a mono panel.
+   In Auto context, the host requests stereo after detecting a player camera.
+   F6 or both thumbsticks held for 700 ms select a manual context override.
+
+Left stick moves; right stick turns. Right stick click recentres. Right
+trigger fires, left trigger is precision aim, and right grip opens inventory.
+Hold the left grip for squad commands: A attacks, B defends, X follows,
+Y opens the map and the right trigger performs melee.
+
+The prototype implements first-person tracking, per-eye projection requests
+and native arm IK. It pairs successive game frames. Weapon alignment and
+shot direction need headset validation. Physical controller locomotion,
+room-scale collision and mission-wide compatibility are pending.
+
+FFVR-status.jsonl records the reason a menu or fallback panel is shown.
+FFVRHost.log and FreedomFightersVR.trace.jsonl contain diagnostic details.
