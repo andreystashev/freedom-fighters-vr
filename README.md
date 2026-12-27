@@ -10,6 +10,8 @@ frames, so movement can differ between the eyes. Physical controller
 locomotion, equipped weapon alignment and full mission compatibility still
 need headset testing.
 
+If you'd like to help further development, you can **[support my VR projects on Boosty](https://boosty.to/andreystashev)**.
+
 ## Build and run
 
 On 64-bit Windows, install LLVM-MinGW (tested with 20261006 UCRT) and Python 3.
